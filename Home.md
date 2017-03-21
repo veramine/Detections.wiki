@@ -1,1 +1,1 @@
-Detections documentation.  Click through list on the right.
+Detections documentation.  Click through the pages on the right.
