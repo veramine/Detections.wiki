@@ -42,3 +42,15 @@ Windows UAC grants network owners additional control over which users can authen
 [[images/e9-1.png]]
 
 This particular process (above) was the svchost.exe hosting group policy related services (GPSvcGroup) and also hosting the Microsoft "Local Administrator Password Solution" (LAPS) to provide centralized storage of secrets/passwords in Active Directory.  Therefore, this account-related registry change by this particular process is likely to be legitimate.  However, this detection is a nice way to find attacker lateral movement toolkits.
+
+## Detection of "Sticky Keys" attack
+
+Attackers can leverage control of the registry to grant themselves ability to login to the host by changing a pre-login utility such as sethc.exe or utilman.exe.  Veramine's rule-base detection engine evaluates all registry writes and identifies instances that look like a "Sticky Keys" style attack.  Here is an example detection:
+
+[[images/e10-1.png]]
+
+The Veramine detection algorithm for this particular attack looks at regkey creation under 
+
+    HKLM\Software\Microsoft\Windows NT\CurrentVersion\\Image File Execution Options
+
+where names such as sethc.exe, utilman.exe, or osk.exe have set the Debugger subkey.
