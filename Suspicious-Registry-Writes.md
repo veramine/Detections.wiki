@@ -1,4 +1,4 @@
-## Detecting the creation of registry-based autoruns
+## Detecting creation of registry-based autoruns
 
 In many cases (but now always), attackers desire to persist beyond a reboot that will terminate any running processes.  Malicious software often chooses to do this by writing to the registry at specific autostart execution points.  The Microsoft SysInternals Autoruns tool ([[https://technet.microsoft.com/en-us/sysinternals/bb963902.aspx]]) is a helpful way to get a current snapshot of all the currently active autoruns.  The Veramine sensor sends metadata about registry writes to the server and the rules-based detection algorithm evaluates those to determine if any created a new autorun.
 
@@ -12,7 +12,7 @@ Here we see a similar registry key written but this time by legitimate, authoriz
 
 Thankfully, the creation of registry-based autoruns is not super common so this detection algorithm does not generate a huge amount of noise.
 
-## Detecting of registry-based user hiding
+## Detecting registry-based user hiding
 
 Attackers sometimes attempt to surreptitiously add a new user and then prevent that new user from appearing in the Windows user list.  Metasploit has built-in support for this user-hiding mechanism:
 
