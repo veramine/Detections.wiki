@@ -35,7 +35,7 @@ Attackers sometimes attempt to surreptitiously add a new user and then prevent t
 
 The Veramine rules-based detection engine detects processes attempting to hide users from the Windows Welcome screen in this way.
 
-## Detection of changes to the Remote UAC policy
+## Detecting changes to the Remote UAC policy
 
 Windows UAC grants network owners additional control over which users can authenticate over the network via psexec-like remote command execution tools.  Metasploit and other hacking tools automate the disabling of these controls by changing or disabling UAC Remote Restrictions.  The Veramine rules-based detection engine detects processes attempting to perform this registry modification.  This would likely show up as a standalone, unsigned, suspicious process binary making the change.  Here's an example of a legitimate svchost.exe changing this registry key for legitimate purposes:
 
