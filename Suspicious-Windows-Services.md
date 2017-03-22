@@ -20,6 +20,4 @@ Clicking on the service binary, we also see that 49 different anti-virus engines
 
 [[images/sppsvc1.png]]
 
- best way to gain more confidence in a parti
-
-The Veramine detection UI includes the anti-malware scan stats but that can sometimes be misleading.  More valuable is looking at a cluster of interesting behavior from multiple different signals and combine those signals to make a trust decision.  In the case of the SPPService above, there were three other detection signals in addition to the service binary being unsigned.  First,
+These rule-based Windows service creation detection algorithms are designed to filter out and remove most of the un-interesting service creations and help point analysts toward potentially interesting events that might immediately stand out as obviously malicious or may require further investigation.
