@@ -18,6 +18,10 @@ This approach has also detected instances of a high privileged process launching
 
 [[images/e1-5.png]]
 
+## Unsigned binary in Windows directory launches rundll32.exe
+
+Metasploit and some other exploitation frameworks sometimes place and launch an unsigned binary in the Windows directory and then launch child rundll32.exe processes using that unsigned binary.  This is a common Metasploit pattern.  The Veramine rules-based detection algorithm highlights incidents of this pattern.
+
 ## Potential False Positives
 
 We have seen several instances where software updaters use cmd.exe as part of the update process. For example, here is a case of an updater deleting itself via cmd.exe:
