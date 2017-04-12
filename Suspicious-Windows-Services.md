@@ -16,6 +16,8 @@ It detects the start of the Remote Registry service, an event that might be norm
 
 [[images/e11-1.png]]
 
+## Investigating Service-related Detections
+
 In some cases, it can be difficult to know whether a particular unsigned or downloaded service binary is legitimate.  You can quickly get a better idea of the legitimacy of a particular indicator by looking to see if other indicators also highlighted a particular event.  For example, in the case of the SPPSvc above, three different indicators all pointed to this service as suspicious:
 
 [[images/sppsvc.png]]
