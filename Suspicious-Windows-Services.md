@@ -4,7 +4,7 @@ The Veramine detection engine highlights several different potentially-interesti
 
 [[images/e12a-1.png]]
 
-## Unsigned Windows service binary
+## Windows service binary is not signed
 
 It detects instances of a service starting where the service binary is unsigned, such as the following case of an infection:
 
