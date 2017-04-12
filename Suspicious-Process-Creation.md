@@ -22,7 +22,13 @@ This approach has also detected instances of a high privileged process launching
 
 Metasploit and some other exploitation frameworks sometimes place and launch an unsigned binary in the Windows directory and then launch child rundll32.exe processes using that unsigned binary.  This is a common Metasploit pattern.  The Veramine rules-based detection algorithm highlights incidents of this pattern.
 
-## Potential False Positives
+## Process Launches without opting in to ASLR and/or DEP
+
+Instances of this detection algorithm are marked as "Low" severity because many, many commonly-used, safe-to-execute processes do not opt in to one of ASLR and/or DEP.  This detection algorithm is most useful to corroborate other detection results.  On an even moderately-sized installation of the Veramine product, you will exhaust your patience if you attempt to review every detection in this category.
+
+[[images/m-1.png]]
+
+## Investigating Potential False Positives
 
 We have seen several instances where software updaters use cmd.exe as part of the update process. For example, here is a case of an updater deleting itself via cmd.exe:
 
