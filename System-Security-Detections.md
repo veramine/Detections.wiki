@@ -5,3 +5,7 @@ The Veramine sensor also detects weaknesses where the endpoint could be vulnerab
 [[images/m4-1.png]]
 
 [[images/m4-2.png]]
+
+## Investigating Potential False Positive cases
+
+We encounter known-safe instances of this pattern every day.  This detection is not meant to highlight potential attacks, only weaknesses that may point to mitigation opportunities.  
