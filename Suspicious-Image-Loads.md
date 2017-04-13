@@ -1,5 +1,29 @@
 ## Detecting Elevation of Privilege attacks via Suspicious Image Loads
 
+We often see the following pattern in local privilege escalation (LPE):
+
+ - User mode application loads a kernel mode driver to hunt for offsets to use as part of the exploit.
+ - User mode application triggers the driver vulnerability.
+ - Exploit runs and launches a new process at high privilege.
+
+Any binaries that were loaded as a driver and then subsequently loaded by a user mode process trigger this detection.  Here are two examples:  
+
+[[images/r1-1.png]]
+
+[[images/r1-2.png]]
+
+Not every single instance of this detection will be an elevation of privilege attack.  We have seen the following legitimate instances of a user mode application loading a driver file:
+
+- Dropbox indexing files
+- Anti-malware engines scanning files
+- Explorer.exe browsing files
+- Video playback applications loading video driver
+
+When investigating an instance of this type of detection, answer is in the context.  For example, this is a clear elevation of privilege attack:
+
+[[images/r1-3.png]]
+
+But TeamViewer loading vga.dll, and seeing that pattern on multiple or dozens of systems across your enterprise network?  That might be ok.
 
 ## Detecting DLL side-loading attacks
 
