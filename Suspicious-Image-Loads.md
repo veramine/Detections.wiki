@@ -1,3 +1,6 @@
+## Detecting Elevation of Privilege attacks via Suspicious Image Loads
+
+
 ## Detecting DLL side-loading attacks
 
 Some software is not careful about specifying the path from which it loads a particular DLL.  In these cases, if an attacker is able to place a malicious DLL with a specific name in the directory from which the software loads, the software may load the attacker's malicious DLL.  We can detect this using the Veramine rules-based detection engine by evaluating every image load for this condition:
