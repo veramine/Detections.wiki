@@ -8,9 +8,9 @@ The Veramine sensor also detects weaknesses where the endpoint could be vulnerab
 
 ## Potential Weakening of system security
 
-The Veramine sensor detects instances of a high privileged process weakening the access control list in such a way that lower privileged users may be able to tamper with the binary.  These detections are not flagging attempts at elevation of privilege but rather noting opportunities for attackers that should be evaluated and mitigated.  Here is an example: two examples:
+The Veramine sensor detects instances of a high privileged process weakening an Access Control List (ACL) in such a way that lower privileged users may be able to tamper with the binary.  These detections are not necessarily flagging elevation of privilege attacks but rather noting elevation of privilege opportunities that should be evaluated and mitigated.  Here is an example: 
 
-
+[[images/m4-3.png]]
 
 ## Investigating Potential False Positive cases
 
