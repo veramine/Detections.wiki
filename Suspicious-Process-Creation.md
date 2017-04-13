@@ -24,7 +24,7 @@ There exists a set of built-in Windows commands (net localgroup administrator, w
 
 [[images/r2-1.png]]
 
-[[images/r2-1.png]]
+[[images/r2-2.png]]
 
 ## Unsigned binary in Windows directory launches rundll32.exe
 
