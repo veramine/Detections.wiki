@@ -39,6 +39,12 @@ Here's an example of a successful detection of this type of attack.
 
 [[images/e7-1.png]]
 
+## Browser loads suspicious DLL
+
+The Veramine detection engine includes rules-based detection capability to highlight instances of specific processes loading specific DLLs where the combination is commonly seen in attacks.  The Veramine ML Process Profiling provides this capability much more extensively.  Here is an instance of a rules-based detection:
+
+[[images/r3-1.png]]
+
 ## Detecting binaries downloaded from the internet and loaded
 
 Modern browsers and email clients add an Alternate Data Stream when writing binaries, indicating that the file had been downloaded from the internet.  The Veramine sensor includes this metadata within the ImageLoad message, allowing rules-based Veramine detection engine to highlight instances where a process loaded a binary that had been downloaded from the internet or had been attached to an email.  Here's an example of that type of detection:
