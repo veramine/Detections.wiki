@@ -2,7 +2,7 @@
 
 We often see the following pattern in local privilege escalation (LPE):
 
- - User mode application loads a kernel mode driver to hunt for offsets to use as part of the exploit.
+ - User mode application loads a kernel mode driver to enumerate offsets.
  - User mode application triggers the driver vulnerability.
  - Exploit runs and launches a new process at high privilege.
 
