@@ -22,9 +22,9 @@ This approach has also detected instances of a high privileged process launching
 
 There exists a set of built-in Windows commands (net localgroup administrator, whoami, etc) that are often used by attackers but less often by normal users in day-to-day operations.  This list of processes and command line arguments is configurable.  Here are a couple examples of this detection opportunity in action:
 
-[[images/e2-1.png]]
+[[images/r2-1.png]]
 
-[[images/e2-1.png]]
+[[images/r2-1.png]]
 
 ## Unsigned binary in Windows directory launches rundll32.exe
 
