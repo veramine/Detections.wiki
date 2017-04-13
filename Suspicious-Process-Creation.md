@@ -18,6 +18,12 @@ This approach has also detected instances of a high privileged process launching
 
 [[images/e1-5.png]]
 
+## Browser launches suspicious child process
+
+The Veramine detection engine includes rules-based detections for several parent-child process combinations that are commonly seen in attacks and rarely seen in legitimate operation.  The Veramine ML Process Profiling provides this capability much more extensively.  Here is an instance of a rules-based detection:
+
+[[images/r4-1.png]]
+
 ## Detecting Commonly Used Attacker processes
 
 There exists a set of built-in Windows commands (net localgroup administrator, whoami, etc) that are often used by attackers but less often by normal users in day-to-day operations.  This list of processes and command line arguments is configurable.  Here are a couple examples of this detection opportunity in action:
