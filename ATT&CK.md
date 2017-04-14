@@ -19,7 +19,20 @@ At Veramine we believe this matrix is a helpful way for defenders to think about
 | Hypervisor |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Legitimate Credentials |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Local Port Monitor |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-
+| Logon Scripts |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Modify Existing Service |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Netsh Helper DLL |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| New Service |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Path Interception |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Redundant Access |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Registry Run Keys / Start Folder |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Scheduled Task |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Security Support Provider |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Service Registry Permissions Weakness |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Shortcut Modification |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Web Shell |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Windows Management Instrumentation Event Subscription |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Winlogon Helper DLL |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 
 | Tables        | Are             | Cool  |
 | ------------- |:---------------:| -----:|
