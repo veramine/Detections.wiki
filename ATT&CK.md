@@ -8,5 +8,3 @@
 + this text is highlighted in green
 - this text is highlighted in red
 ```
-
-<span style=“color:green;”> text goes here</span>
