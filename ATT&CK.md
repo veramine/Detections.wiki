@@ -1,3 +1,6 @@
+| 
+
+
 | Tables        | Are             | Cool  |
 | ------------- |:---------------:| -----:|
 | col 3 is      | right-aligned   | $1600 |
@@ -20,3 +23,4 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 
 Yes &#x2705;
 No &#x274E;
+U+274C
