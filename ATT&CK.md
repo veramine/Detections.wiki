@@ -15,7 +15,7 @@ At Veramine we believe this matrix is a helpful way for defenders to think about
 | zebra stripes | are neat        |    $1 |
 
 
-[I'm a relative reference to a repository file](../)
+[I'm a relative reference to a repository file](Persistence:-Accessibility-Features)
 
 
 Markdown | Less | Pretty
