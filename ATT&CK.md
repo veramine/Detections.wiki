@@ -34,7 +34,7 @@ At Veramine we believe this matrix is a helpful way for defenders to think about
 | Windows Management Instrumentation Event Subscription |  | Regsvcs/Regasm |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Winlogon Helper DLL | | Regsvr32 |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 |  | | Rootkit |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-|  | | Rundll32 |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Veramine Addition: Icon Overlay Handler | | Rundll32 |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 |  | | Scripting |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 |  | | Software Packing |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 |  | | Timestomp |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
