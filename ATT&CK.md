@@ -9,7 +9,6 @@
 - this text is highlighted in red
 ```
 
-&#9745;
+
 &#x2705;
-&#x10102;
 &#x274E;
