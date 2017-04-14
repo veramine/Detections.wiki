@@ -13,6 +13,12 @@ At Veramine we believe this matrix is a helpful way for defenders to think about
 | Change Default File Association |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Component Firmware |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Component Object Model Hijacking |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| DLL Search Order Hijacking |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| External Remote Services |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| File System Permissions Weakness |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Hypervisor |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Legitimate Credentials |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Local Port Monitor |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 
 
 | Tables        | Are             | Cool  |
