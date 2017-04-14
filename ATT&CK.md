@@ -4,11 +4,6 @@
 | col 2 is      | centered        |   $12 |
 | zebra stripes | are neat        |    $1 |
 
-```diff
-+ this text is highlighted in green
-- this text is highlighted in red
-```
 
-
-&#x2705;
-&#x274E;
+Yes &#x2705;
+No &#x274E;
