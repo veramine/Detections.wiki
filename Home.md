@@ -38,31 +38,3 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 |  | | Scripting |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 |  | | Software Packing |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 |  | | Timestomp |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-
-| Tables        | Are             | Cool  |
-| ------------- |:---------------:| -----:|
-| col 3 is      | right-aligned   | $1600 |
-| col 2 is      | centered        |   $12 |
-| zebra stripes | are neat        |    $1 |
-
-
-[I'm a relative reference to a repository file](Persistence:-Accessibility-Features)
-[[Link Text|Persistence:-Accessibility-Features]]
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
-
-Emphasis, aka italics, with *asterisks* or _underscores_.
-
-Strong emphasis, aka bold, with **asterisks** or __underscores__.
-
-Combined emphasis with **asterisks and _underscores_**.
-
-Strikethrough uses two tildes. ~~Scratch this.~~
-
-Yes &#x2705;
-No &#x274E;
-&#x274C;
-
