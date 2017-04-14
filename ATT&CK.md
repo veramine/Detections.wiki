@@ -7,32 +7,32 @@ At Veramine we believe this matrix is a helpful way for defenders to think about
 |-------------|-----------------------|-----------------|-------------------|-----------|------------------|-----------|----------------|--------------|---------------------|
 | [[Accessibility Features|Persistence:-Accessibility-Features]] &#x2705; | Accessibility Features | Defense Evasion 1 | Credential Access 1 | Discovery 1 | Lateral Movement 1 | Execution 1 | Collection 1 | Exfiltration 1 | Command and Control 1 |
 | AppInit DLLs &#x2705; | AppInit DLLs | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Authentication Package |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Basic Input/Output System |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Bootkit |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Change Default File Association |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Component Firmware |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Component Object Model Hijacking |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| DLL Search Order Hijacking |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| External Remote Services |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| File System Permissions Weakness |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Hypervisor |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Legitimate Credentials |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Local Port Monitor |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Logon Scripts |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Modify Existing Service |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Netsh Helper DLL |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| New Service |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Path Interception |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Redundant Access |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Registry Run Keys / Start Folder |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Scheduled Task |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Security Support Provider |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Service Registry Permissions Weakness |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Shortcut Modification |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Web Shell |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Windows Management Instrumentation Event Subscription |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Winlogon Helper DLL |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Authentication Package | Bypass User Account Control | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Basic Input/Output System | DLL Injection | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Bootkit | DLL Search Order Hijacking | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Change Default File Association | Exploitation of Vulnerability | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Component Firmware | File System Permissions Weakness | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Component Object Model Hijacking | Legitimate Credentials | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| DLL Search Order Hijacking | Local Port Monitor | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| External Remote Services | New Service | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| File System Permissions Weakness | Path Interception | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Hypervisor | Scheduled Task | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Legitimate Credentials | Service Registry Permissions Weakness | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Local Port Monitor | Web Shell | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Logon Scripts | | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Modify Existing Service |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Netsh Helper DLL |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| New Service |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Path Interception |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Redundant Access |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Registry Run Keys / Start Folder |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Scheduled Task |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Security Support Provider |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Service Registry Permissions Weakness |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Shortcut Modification |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Web Shell |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Windows Management Instrumentation Event Subscription |  | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Winlogon Helper DLL | | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 
 | Tables        | Are             | Cool  |
 | ------------- |:---------------:| -----:|
