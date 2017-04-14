@@ -8,3 +8,6 @@
 + this text is highlighted in green
 - this text is highlighted in red
 ```
+
+
+<h2 style="color: blue">CatPhotoApp</h2>
