@@ -7,6 +7,13 @@ At Veramine we believe this matrix is a helpful way for defenders to think about
 |-------------|-----------------------|-----------------|-------------------|-----------|------------------|-----------|----------------|--------------|---------------------|
 | [[Accessibility Features|Persistence:-Accessibility-Features]] &#x2705; |  Privilege Escalation 1 | Defense Evasion 1 | Credential Access 1 | Discovery 1 | Lateral Movement 1 | Execution 1 | Collection 1 | Exfiltration 1 | Command and Control 1 |
 | AppInit DLLs &#x2705; |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Authentication Package |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Basic Input/Output System |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Bootkit |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Change Default File Association |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Component Firmware |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Component Object Model Hijacking |  Privilege Escalation 2 | Defense Evasion 2 | Credential Access 2 | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+
 
 | Tables        | Are             | Cool  |
 | ------------- |:---------------:| -----:|
