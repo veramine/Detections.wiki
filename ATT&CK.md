@@ -5,7 +5,7 @@ At Veramine we believe this matrix is a helpful way for defenders to think about
 
 | Persistence |  Privilege Escalation | Defense Evasion | Credential Access | Discovery | Lateral Movement | Execution | Collection | Exfiltration | Command and Control |
 |-------------|-----------------------|-----------------|-------------------|-----------|------------------|-----------|----------------|--------------|---------------------|
-| [[Accessibility Features|Persistence:-Accessibility-Features]] &#x2705; | [[Accessibility Features|Persistence:-Accessibility-Features]] &#x2705; | Binary Padding | Brute Force | Discovery 1 | Lateral Movement 1 | Execution 1 | Collection 1 | Exfiltration 1 | Command and Control 1 |
+| [[Accessibility Features|_Accessibility-Features]] &#x2705; | [[Accessibility Features|Persistence:-Accessibility-Features]] &#x2705; | Binary Padding | Brute Force | Discovery 1 | Lateral Movement 1 | Execution 1 | Collection 1 | Exfiltration 1 | Command and Control 1 |
 | AppInit DLLs &#x2705; | AppInit DLLs | Bypass User Account Control | Credential Dumping | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Authentication Package | Bypass User Account Control | Code Signing | Credential Manipulation | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Basic Input/Output System | DLL Injection | Component Firmware | Credentials in Files | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
