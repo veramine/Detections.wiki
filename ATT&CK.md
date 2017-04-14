@@ -1,4 +1,6 @@
-The MITRE ATT&CK Matrix™ is an overview of the attacker tactics and techniques.  You can learn more about the ATT&CK model at  [https://attack.mitre.org/wiki/Main_Page](https://attack.mitre.org/wiki/Main_Page). It visually aligns individual techniques under the tactics in which they can be applied. Some techniques span more than one tactic because they can be used for different purposes.  At Veramine we believe this matrix is a helpful way for defenders to think about coverage and we are making an effort to describe Veramine's detection and response capabilities in the context of this matrix.
+The MITRE ATT&CK Matrix™ is an overview of the attacker tactics and techniques.  You can learn more about the ATT&CK model at  [https://attack.mitre.org/wiki/Main_Page](https://attack.mitre.org/wiki/Main_Page). It visually aligns individual techniques under the tactics in which they can be applied. Some techniques span more than one tactic because they can be used for different purposes.  
+
+At Veramine we believe this matrix is a helpful way for defenders to think about coverage and we are making an effort to describe Veramine's detection and response capabilities in the context of this matrix.
 
 
 | Persistence |  Privilege Escalation | Defense Evasion | Credential Access | Discovery | Lateral Movement | Execution | Collection | Exfiltration | Command and Control |
