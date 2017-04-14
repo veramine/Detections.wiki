@@ -23,4 +23,4 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 
 Yes &#x2705;
 No &#x274E;
-U+274C
+&#x274C
