@@ -19,3 +19,5 @@ We also detect a few special cases of service binaries that may be interesting b
 [[images/e12a-1.png]]
 
 [[images/e12b-2.png]]
+
+For full details about our File System Permissions Weakness detections, please login to the Veramine portal and review the User's Guide Windows Services and System Security detection categories.
