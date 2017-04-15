@@ -14,13 +14,8 @@ The Veramine detection engine also reports instances where a high privileged pro
 
 [[images/m4-4.png]]
 
+We also detect a few special cases of service binaries that may be interesting based on heuristics we have seen attackers employ.  Here are two examples of those suspicious service binary detections:
 
+[[images/e12a-1.png]]
 
-even goes as far as to alert on instances where a process running at high privilege weakens 
-
-useful detection rules for both scenarios.  First, the Veramine sensor provides deep visibility into the operation of Windows services
-
-several very useful kinds of detection for this scenario.  First, our rules-based detection pipeline highlights any  
-
-detects instances where an application has changed the accessibility features in a manner that looks like the "Sticky Keys" style attack. Here is an example detection:
-
+[[images/e12b-2.png]]
