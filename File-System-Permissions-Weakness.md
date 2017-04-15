@@ -10,7 +10,13 @@ First, the sensor reports every instance where a process running at high privile
 
 [[images/m4-2.png]]
 
+The Veramine detection engine also reports instances where a high privileged process weakens the ACL in such a way that lower privileged users may be able to tamper with the binary in the future.  These detections are not necessarily flagging elevation of privilege attacks but rather noting potential newly-created elevation of privilege opportunities that should be evaluated and mitigated.  Here is an example:
 
+[[images/m4-3.png]]
+
+
+
+even goes as far as to alert on instances where a process running at high privilege weakens 
 
 useful detection rules for both scenarios.  First, the Veramine sensor provides deep visibility into the operation of Windows services
 
