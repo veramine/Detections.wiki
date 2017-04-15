@@ -11,7 +11,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Basic Input/Output System ❌ | DLL Injection | Component Firmware | Credentials in Files | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Bootkit ❌ | DLL Search Order Hijacking | Component Object Model Hijacking | Exploitation of Vulnerability | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Change Default File Association | Exploitation of Vulnerability | DLL Injection | Input Capture | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Component Firmware | File System Permissions Weakness | DLL Search Order Hijacking | Network Sniffing | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Component Firmware ❌ | File System Permissions Weakness | DLL Search Order Hijacking | Network Sniffing | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Component Object Model Hijacking | Legitimate Credentials | [[DLL Side-Loading|DLL-Side-Loading]] &#x2705; | Two-Factor Authentication Interception | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | DLL Search Order Hijacking | Local Port Monitor | Disabling Security Tools |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | External Remote Services | New Service | Exploitation of Vulnerability |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
