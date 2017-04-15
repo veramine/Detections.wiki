@@ -20,7 +20,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[Icon Overlay Handler|Icon-Overlay-Handler]] &#x2705; | Service Registry Permissions Weakness | Indicator Blocking |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Legitimate Credentials | Web Shell | Indicator Removal from Tools |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Local Port Monitor | | Indicator Removal on Host |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Logon Scripts |  | Install Root Certificate |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| [[Logon Scripts|Logon-Scripts]] &#x2705; |  | Install Root Certificate |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Modify Existing Service |  | InstallUtil |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Netsh Helper DLL |  | Legitimate Credentials |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | New Service |  | MSBuild |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
