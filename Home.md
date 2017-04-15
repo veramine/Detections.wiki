@@ -16,7 +16,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | DLL Search Order Hijacking | Local Port Monitor | Disabling Security Tools |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | External Remote Services ❌ | New Service | Exploitation of Vulnerability |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | File System Permissions Weakness | Path Interception | File Deletion |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Hypervisor | Scheduled Task | File System Logical Offsets |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Hypervisor ❌ | Scheduled Task | File System Logical Offsets |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | [[Icon Overlay Handler|Icon-Overlay-Handler]] &#x2705; | Service Registry Permissions Weakness | Indicator Blocking |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Legitimate Credentials | Web Shell | Indicator Removal from Tools |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Local Port Monitor | | Indicator Removal on Host |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
