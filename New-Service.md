@@ -6,7 +6,7 @@ Veramine's detection engine flags every new service that is created.  Here is an
 
 [[images/e12c-1.png]]
 
-The Veramine rules-based detection engine also flags several heuristics related to services starting that may be interesting.  Here are two further examples:
+News service detection is a "Low" severity detection because many services are started and most are safe and trustworthy.  The Veramine rules-based detection engine also includes several other heuristic-based detections related to services starting that are flagged at "Medium" severity.  Here are two further examples:
 
 [[images/e12a-1.png]]
 
