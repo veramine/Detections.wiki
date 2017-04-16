@@ -6,7 +6,7 @@ Veramine's detection engine flags every new service that is created.  Here is an
 
 [[images/e12c-1.png]]
 
-New service detection is a "Low" severity detection because many services are started and most are safe and trustworthy.  The Veramine rules-based detection engine also includes several other heuristic-based detections related to services starting that are flagged at "Medium" severity.  Here are two further examples:
+New service detection is a "Low" severity detection because services are created during the installation of new applications and in response to other normal events on an enterprise network.  The Veramine rules-based detection engine also includes several other heuristic-based detections related to services that are flagged at "Medium" severity.  Here are two further examples:
 
 [[images/e12a-1.png]]
 
