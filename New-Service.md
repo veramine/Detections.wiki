@@ -6,6 +6,10 @@ Veramine's detection engine flags every new service that is created.  Here is an
 
 [[images/e12c-1.png]]
 
+The Veramine rules-based detection engine also flags several heuristics related to services starting that may be interesting.  Here are two further examples:
 
+[[images/e12a-1.png]]
 
-For more information about our AppInit DLL tactic detection mechanism, please login to the Veramine portal and review the User's Guide Registry Writes detection category.
+[[images/e12b-2.png]]
+
+For more information about Windows Service related tactic detections, please login to the Veramine portal and review the User's Guide Windows Services detection category.
