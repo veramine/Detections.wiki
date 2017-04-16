@@ -22,7 +22,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Local Port Monitor | | Indicator Removal on Host |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | [[Logon Scripts|Logon-Scripts]] &#x2705; |  | Install Root Certificate |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Modify Existing Service |  | InstallUtil |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Netsh Helper DLL |  | Legitimate Credentials |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| [[Netsh Helper DLL|Netsh-Helper-DLL]] &#x2705; |  | Legitimate Credentials |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | [[New Service|New-Service]] &#x2705; |  | MSBuild |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Path Interception |  | Masquerading |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Redundant Access |  | Modify Registry |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
