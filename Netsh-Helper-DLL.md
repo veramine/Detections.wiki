@@ -14,12 +14,10 @@ We have seen safe-looking conhost.exe false positive at one of our customers.  H
 
 [[images/e20-4.png]]
 
-As you can see, this netsh.exe was launched as part of the Dropbox installation to modify the Windows firewall to enable file sharing on the local subnet.  For whatever reason as part of that instantiation a conhost.exe also launched and immediately exited.  Here are a couple other instances of netsh.exe launching safe-looking child processes:
+As you can see, this netsh.exe was launched as part of the Dropbox installation to modify the Windows firewall to enable file sharing on the local subnet.  For whatever reason as part of that instantiation a conhost.exe also launched and immediately exited.  Here are a another instance of netsh.exe launching a safe-looking conhost.exe process:
 
 [[images/e20-3.png]]
 
-[[images/e20-2.png]]
+Each detection of this type (netsh.exe child process) will be bucketized by child process name.  So you'll need to make one determination on trustworthiness per unique child process.  In your environment, if conhost.exe appears to be a safe child process of netsh.exe, you might consider Hiding that single detection bucket to cause new instances of it to not appear in your detections feed by default.
 
-The detection bucket for this rule includes the name of the child process being launched.  So if you determine in your environment that conhost.exe is a safe 
-
-For more information about Windows Service related tactic detections, please login to the Veramine portal and review the User's Guide Windows Services detection category.
+You may find this Netsh Helper DLL useful to trigger the Veramine detection algorithms related to Netsh Helper DLLs:  https://github.com/outflanknl/NetshHelperBeacon.  You can also read more information about tactics related to the Netsh Helper DLL in the User's Guide hosted on the Veramine portal after logging in as a valid customer.
