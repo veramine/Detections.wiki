@@ -4,6 +4,6 @@ Veramine's detection engine flags several Winlogon-related persistence registry 
 
 [[images/e25-1.png]]
 
-[[images/e22-1.png]]
+[[images/e22-2.png]]
 
 You can read more information about tactics related to the Winlogon Helper DLL in the User's Guide hosted on the Veramine portal after logging in as a valid customer.
