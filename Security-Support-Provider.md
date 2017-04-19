@@ -3,3 +3,11 @@ Windows Security Support Provider (SSP) DLLs are loaded into the Local Security 
 Veramine's detection engine highlights additions or modifications to these registry keys as can be seen in the following example detection:
 
 [[images/e26-1.png]]
+
+Each SSP is loaded into lsass.exe.  The Veramine detection engine also alerts on untrusted binaries being loaded by lsass.exe, whether via the mechanism of a Security Package or otherwise.  Here is an example of lsass.exe loading a new DLL for the first time for this particular customer:
+
+[[images/e27-1.png]]
+
+The mimilib.dll in this particular case was loaded after being added to the list of Security Packages.  Clicking the binary details link embedded in the detection reveals that the binary is unsigned and flagged as malicious by dozens of AV products.  
+
+[[images/e27-2.png]]
