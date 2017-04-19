@@ -7,7 +7,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 |-------------|-----------------------|-----------------|-------------------|
 | [[Accessibility Features|Accessibility-Features]] &#x2705; | [[Accessibility Features|Accessibility-Features]] &#x2705; | Binary Padding | Brute Force | 
 | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | Bypass User Account Control | Credential Dumping | 
-| Authentication Package | Bypass User Account Control | Code Signing | Credential Manipulation | 
+| [[Authentication Package|LSA-Packages]] &#x2705; | Bypass User Account Control | Code Signing | Credential Manipulation | 
 | Basic Input/Output System ❌ | DLL Injection | Component Firmware | Credentials in Files | 
 | Bootkit ❌ | DLL Search Order Hijacking | Component Object Model Hijacking | Exploitation of Vulnerability | 
 | Change Default File Association | Exploitation of Vulnerability | DLL Injection | Input Capture | 
@@ -28,7 +28,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Redundant Access |  | Modify Registry |   | 
 | [[Registry Run Keys / Start Folder|Registry-Run-Key]] &#x2705; |  | NTFS Extended Attributes |   | 
 | Scheduled Task ❌ |  | Network Share Connection Removal |   | 
-| [[Security Support Provider|Security-Support-Provider]] &#x2705; |  | Obfuscated Files or Information |   | 
+| [[Security Support Provider|LSA-Packages]] &#x2705; |  | Obfuscated Files or Information |   | 
 | Service Registry Permissions Weakness |  | Process Hollowing |   | 
 | Shortcut Modification ❌ |  | Redundant Access |   | 
 | Web Shell ❌ |  | Regsvcs/Regasm |   | 
