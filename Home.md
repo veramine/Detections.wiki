@@ -17,23 +17,23 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | External Remote Services ❌ | [[New Service|New-Service]] &#x2705; | Exploitation of Vulnerability |   | 
 | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | Path Interception | File Deletion |   | 
 | Hypervisor ❌ | Scheduled Task ❌ | File System Logical Offsets |   | 
-| [[Icon Overlay Handler|Icon-Overlay-Handler]] &#x2705; | Service Registry Permissions Weakness | Indicator Blocking |   | 
-| Legitimate Credentials | Web Shell | Indicator Removal from Tools |   | 
-| [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | | Indicator Removal on Host |   | 
-| [[Logon Scripts|Logon-Scripts]] &#x2705; |  | Install Root Certificate |   | 
-| Modify Existing Service |  | InstallUtil |   | 
-| [[Netsh Helper DLL|Netsh-Helper-DLL]] &#x2705; |  | Legitimate Credentials |   | 
-| [[New Service|New-Service]] &#x2705; |  | MSBuild |   | 
-| Path Interception |  | Masquerading |   | 
-| Redundant Access |  | Modify Registry |   | 
-| [[Registry Run Keys / Start Folder|Registry-Run-Key]] &#x2705; |  | NTFS Extended Attributes |   | 
-| Scheduled Task ❌ |  | Network Share Connection Removal |   | 
-| [[Security Support Provider|LSA-Packages]] &#x2705; |  | Obfuscated Files or Information |   | 
-| Service Registry Permissions Weakness |  | Process Hollowing |   | 
-| Shortcut Modification ❌ |  | Redundant Access |   | 
-| Web Shell ❌ |  | Regsvcs/Regasm |   | 
-| Windows Management Instrumentation Event Subscription ❌ | | Regsvr32 |   | 
-| [[Winlogon Helper DLL|Winlogon-Helper-DLL]] &#x2705; | | Rootkit |   | 
+| Legitimate Credentials | Service Registry Permissions Weakness | Indicator Blocking |   | 
+| [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Web Shell | Indicator Removal from Tools |   | 
+| [[Logon Scripts|Logon-Scripts]] &#x2705; | | Indicator Removal on Host |   | 
+| Modify Existing Service |  | Install Root Certificate |   | 
+| [[Netsh Helper DLL|Netsh-Helper-DLL]] &#x2705; |  | InstallUtil |   | 
+| [[New Service|New-Service]] &#x2705; |  | Legitimate Credentials |   | 
+| Path Interception |  | MSBuild |   | 
+| Redundant Access |  | Masquerading |   | 
+| [[Registry Run Keys / Start Folder|Registry-Run-Key]] &#x2705; |  | Modify Registry |   | 
+| Scheduled Task ❌ |  | NTFS Extended Attributes |   | 
+| [[Security Support Provider|LSA-Packages]] &#x2705; |  | Network Share Connection Removal |   | 
+| Service Registry Permissions Weakness |  | Obfuscated Files or Information |   | 
+| Shortcut Modification ❌ |  | Process Hollowing |   | 
+| Web Shell ❌ |  | Redundant Access |   | 
+| Windows Management Instrumentation Event Subscription ❌ |  | Regsvcs/Regasm |   | 
+| [[Winlogon Helper DLL|Winlogon-Helper-DLL]] &#x2705; | | Regsvr32 |   | 
+|  | | Rootkit |   | 
 |  | | Rundll32 |   | 
 |  | | Scripting |   | 
 |  | | Software Packing |   | 
