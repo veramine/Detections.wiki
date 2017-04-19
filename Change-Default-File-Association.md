@@ -7,4 +7,4 @@ Veramine's detection engine detects instances where certain applications modify 
 
 The installer for certain legitimate applications may set a default file association.  Therefore, this algorithm creates only "Low" severity detections until the point in time when this particular algorithm includes machine learning to increase the fidelity of alerts.  
 
-For more information about our Default File Association tactic detection mechanism (including the criteria for a process to be omitted), please login to the Veramine portal and review the User's Guide Registry Writes detection category.
+More information about our Default File Association tactic detection mechanism (including the criteria for a process to be included or omitted) is included in the User's Guide present after logging in to the Veramine portal.
