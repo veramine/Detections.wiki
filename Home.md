@@ -31,7 +31,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Security Support Provider |  | Obfuscated Files or Information |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Service Registry Permissions Weakness |  | Process Hollowing |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Shortcut Modification |  | Redundant Access |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Web Shell |  | Regsvcs/Regasm |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| Web Shell ❌ |  | Regsvcs/Regasm |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Windows Management Instrumentation Event Subscription ❌ | | Regsvr32 |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | [[Winlogon Helper DLL|Winlogon-Helper-DLL]] &#x2705; | | Rootkit |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 |  | | Rundll32 |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
