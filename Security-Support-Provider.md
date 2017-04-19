@@ -12,4 +12,6 @@ The mimilib.dll in this particular case was loaded after being added to the list
 
 [[images/e27-2.png]]
 
+The two buttons on this page allow for easy access to download a copy of the binary for further analysis or to take action such as blocking this binary from being loaded by any process on any machine across the network.
+
 For more information about our Security Support Provider tactic detection mechanism, please login to the Veramine portal and review the User's Guide Registry Writes and Image Loads detection categories.
