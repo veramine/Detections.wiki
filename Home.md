@@ -12,13 +12,13 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Bootkit ❌ | DLL Search Order Hijacking | Component Object Model Hijacking | Exploitation of Vulnerability | 
 | [[Change Default File Association|Change-Default-File-Association]] &#x2705; | Exploitation of Vulnerability | DLL Injection | Input Capture | 
 | Component Firmware ❌ | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | DLL Search Order Hijacking | Network Sniffing | 
-| [[Component Object Model Hijacking|Component-Object-Model-Hijacking]] &#x2705; | Legitimate Credentials | [[DLL Side-Loading|DLL-Side-Loading]] &#x2705; | Two-Factor Authentication Interception | 
-| [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | Local Port Monitor | Disabling Security Tools |   | 
+| [[Component Object Model Hijacking|Component-Object-Model-Hijacking]] &#x2705; | Legitimate Credentials ❌ | [[DLL Side-Loading|DLL-Side-Loading]] &#x2705; | Two-Factor Authentication Interception | 
+| [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Disabling Security Tools |   | 
 | External Remote Services ❌ | [[New Service|New-Service]] &#x2705; | Exploitation of Vulnerability |   | 
-| [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | Path Interception | File Deletion |   | 
+| [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | Path Interception ❌ | File Deletion |   | 
 | Hypervisor ❌ | Scheduled Task ❌ | File System Logical Offsets |   | 
 | Legitimate Credentials ❌ | Service Registry Permissions Weakness | Indicator Blocking |   | 
-| [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Web Shell | Indicator Removal from Tools |   | 
+| [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Web Shell ❌ | Indicator Removal from Tools |   | 
 | [[Logon Scripts|Logon-Scripts]] &#x2705; | | Indicator Removal on Host |   | 
 | Modify Existing Service |  | Install Root Certificate |   | 
 | [[Netsh Helper DLL|Netsh-Helper-DLL]] &#x2705; |  | InstallUtil |   | 
