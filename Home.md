@@ -10,7 +10,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[Authentication Package|LSA-Packages]] &#x2705; | Bypass User Account Control | Code Signing | Credential Manipulation | 
 | Basic Input/Output System ❌ | DLL Injection | Component Firmware | Credentials in Files | 
 | Bootkit ❌ | DLL Search Order Hijacking | Component Object Model Hijacking | Exploitation of Vulnerability | 
-| Change Default File Association | Exploitation of Vulnerability | DLL Injection | Input Capture | 
+| [[Change Default File Association|Change-Default-File-Association]] &#x2705; | Exploitation of Vulnerability | DLL Injection | Input Capture | 
 | Component Firmware ❌ | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | DLL Search Order Hijacking | Network Sniffing | 
 | [[Component Object Model Hijacking|Component-Object-Model-Hijacking]] &#x2705; | Legitimate Credentials | [[DLL Side-Loading|DLL-Side-Loading]] &#x2705; | Two-Factor Authentication Interception | 
 | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | Local Port Monitor | Disabling Security Tools |   | 
