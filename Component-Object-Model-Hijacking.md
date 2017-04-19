@@ -12,8 +12,10 @@ The same process detail page also shows all the binaries loaded by this process.
 
 [[images/e16-3.png]]
 
-Clicking on any of these binaries reveals this was likely to be a legitimate software install and not an attacker persistence mechanism.  For extra verification, one could click the Download link to get a copy of this binary as the Veramine platform saves a single copy of every binary loaded by any process across the corporate network.
+Clicking on any of these binaries reveals this was likely to be a legitimate software install and not an attacker persistence mechanism.  
 
 [[images/e16-4.png]]
+
+For extra verification, one could click the Download link to get a copy of this binary as the Veramine platform saves a single copy of every binary loaded by any process across the corporate network.  If the binary is determined to be malicious or unwanted, the Veramine platform can prevent the binary from being loaded or automatically quarantine any processes loading the binary with a single click of the "Actions" button on that page.
 
 For more information about our COM hijacking tactic detection mechanism, please login to the Veramine portal and review the User's Guide Registry Writes detection category.
