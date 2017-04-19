@@ -8,6 +8,8 @@ Each SSP is loaded as a DLL by lsass.exe.  The Veramine detection engine also al
 
 [[images/e27-1.png]]
 
-The mimilib.dll in this particular case was loaded after being added to the list of Security Packages.  Clicking the binary details link embedded in the detection reveals that the binary is unsigned and flagged as malicious by dozens of AV products.  
+The mimilib.dll in this particular case was loaded after being added to the list of Security Packages.  Clicking the "Binary Details" link embedded in the detection reveals that the binary is unsigned, flagged as malicious by 37 different anti-malware products, and loaded by only a single host:  
 
 [[images/e27-2.png]]
+
+For more information about our Security Support Provider tactic detection mechanism, please login to the Veramine portal and review the User's Guide Registry Writes and Image Loads detection categories.
