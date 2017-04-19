@@ -28,7 +28,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Redundant Access |  | Modify Registry |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | [[Registry Run Keys / Start Folder|Registry-Run-Key]] &#x2705; |  | NTFS Extended Attributes |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Scheduled Task ❌ |  | Network Share Connection Removal |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
-| Security Support Provider |  | Obfuscated Files or Information |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
+| [[Security Support Provider|Security-Support-Provider]] &#x2705; |  | Obfuscated Files or Information |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Service Registry Permissions Weakness |  | Process Hollowing |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Shortcut Modification ❌ |  | Redundant Access |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
 | Web Shell ❌ |  | Regsvcs/Regasm |   | Discovery 2 | Lateral Movement 2 | Execution 2 | Collection 2 | Exfiltration 2 | Command and Control 2 |
