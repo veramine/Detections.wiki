@@ -16,6 +16,9 @@ At first glance, a true UAC bypass may look similar.  Metasploit's windows/local
 
 [[images/uac-3.png]]
 
+However, the context presented in the Veramine portal surrounding that event gives enough clues to determine this one is different.  First, we report the process injection into the notepad.exe process that initiated the UAC bypass:
+
+[[images/uac-4.png]]
 
 
 More information about our Default File Association tactic detection mechanism (including the criteria for a process to be included or omitted) is included in the User's Guide present after logging in to the Veramine portal.
