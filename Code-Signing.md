@@ -6,6 +6,8 @@ Here is an example screenshot from the Binaries interface:
 
 [[images/codesigning-1.png]]
 
-In this example, the following companies are trusted:  Microsoft, 
+In this screenshot, you can see that the following companies are "Globally Trusted":  Microsoft, Google, VMWare, Mozilla.  Some of the Veramine detection algorithms would assign an event a lower severity if an attacker were able to sign malicious code using a code signing certificate issued by a trusted root to one of those companies. (If an attacker were able to sign malware as Microsoft, the world would have bigger problems than reduced Veramine detection capabilities.)
+
+
 
 We hope to enhance this detection in the future to reduce the types of false positives from legitimate UAC elevations and report only suspicious potential UAC bypasses.  In the meantime, we encourage review of the Token Change tactic detection description included in the User's Guide available after logging in to the Veramine portal.
