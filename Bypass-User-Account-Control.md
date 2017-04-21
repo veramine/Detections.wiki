@@ -8,5 +8,9 @@ The Veramine sensor tracks the state of each process token and reports any token
 
 [[images/uac-1.png]]
 
+Here's what happens what the Veramine sensor reports in response to a user clicking the "Show Processes from All Users" button in the task manager.  [[images/uac-6.png]]
+
+[[images/uac-2.png]]
+
 
 More information about our Default File Association tactic detection mechanism (including the criteria for a process to be included or omitted) is included in the User's Guide present after logging in to the Veramine portal.
