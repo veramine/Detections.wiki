@@ -8,7 +8,7 @@ The Veramine sensor tracks the state of each process token and reports any token
 
 [[images/uac-1.png]]
 
-Here's what happens what the Veramine sensor reports in response to a user clicking the "Show Processes from All Users" button in the task manager.  [[images/uac-6.png]]
+Here's what happens what the Veramine sensor reports in response to a user clicking the "Show Processes from All Users" button in the task manager.  [[images/uac-7.png]]
 
 [[images/uac-2.png]]
 
