@@ -9,12 +9,12 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | Bypass User Account Control | Credential Dumping | 
 | [[Authentication Package|LSA-Packages]] &#x2705; | [[Bypass User Account Control|Bypass-User-Account-Control]] &#x2705; | Code Signing | Credential Manipulation | 
 | Basic Input/Output System ❌ | [[DLL Injection|DLL-Injection]] &#x2705; | Component Firmware | Credentials in Files | 
-| Bootkit ❌ | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | Component Object Model Hijacking | Exploitation of Vulnerability | 
-| [[Change Default File Association|Change-Default-File-Association]] &#x2705; | Exploitation of Vulnerability | [[DLL Injection|DLL-Injection]] &#x2705; | Input Capture | 
+| Bootkit ❌ | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | Component Object Model Hijacking | [[Exploitation of Vulnerability|Exploitation-of-Vulnerability]] &#x2705; | 
+| [[Change Default File Association|Change-Default-File-Association]] &#x2705; | [[Exploitation of Vulnerability|Exploitation-of-Vulnerability]] &#x2705; | [[DLL Injection|DLL-Injection]] &#x2705; | Input Capture | 
 | Component Firmware ❌ | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | Network Sniffing | 
 | [[Component Object Model Hijacking|Component-Object-Model-Hijacking]] &#x2705; | Legitimate Credentials ❌ | [[DLL Side-Loading|DLL-Side-Loading]] &#x2705; | Two-Factor Authentication Interception | 
 | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Disabling Security Tools |   | 
-| External Remote Services ❌ | [[New Service|New-Service]] &#x2705; | Exploitation of Vulnerability |   | 
+| External Remote Services ❌ | [[New Service|New-Service]] &#x2705; | [[Exploitation of Vulnerability|Exploitation-of-Vulnerability]] &#x2705; |   | 
 | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | Path Interception ❌ | File Deletion |   | 
 | Hypervisor ❌ | Scheduled Task ❌ | File System Logical Offsets |   | 
 | Legitimate Credentials ❌ | [[Service Registry Permissions Weakness|Service-Registry-Permissions-Weakness]]  &#x2705; | Indicator Blocking |   | 
