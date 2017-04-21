@@ -6,7 +6,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Persistence |  Privilege Escalation | Defense Evasion | Credential Access | 
 |-------------|-----------------------|-----------------|-------------------|
 | [[Accessibility Features|Accessibility-Features]] &#x2705; | [[Accessibility Features|Accessibility-Features]] &#x2705; | Binary Padding | Brute Force | 
-| [[AppInit DLLs|AppInit-DLLs]] &#x2705; | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | Bypass User Account Control | Credential Dumping | 
+| [[AppInit DLLs|AppInit-DLLs]] &#x2705; | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | [[Bypass User Account Control|Bypass-User-Account-Control]] &#x2705; | Credential Dumping | 
 | [[Authentication Package|LSA-Packages]] &#x2705; | [[Bypass User Account Control|Bypass-User-Account-Control]] &#x2705; | Code Signing | Credential Manipulation | 
 | Basic Input/Output System ❌ | [[DLL Injection|DLL-Injection]] &#x2705; | Component Firmware | Credentials in Files | 
 | Bootkit ❌ | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | Component Object Model Hijacking | [[Exploitation of Vulnerability|Exploitation-of-Vulnerability]] &#x2705; | 
