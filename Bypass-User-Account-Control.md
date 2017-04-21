@@ -12,8 +12,10 @@ Here's what happens what the Veramine sensor reports in response to a user click
 
 [[images/uac-2.png]]
 
-At first glance, a true UAC bypass looks very similar.  This is why UAC Bypass detections have "Low" Severity:
+At first glance, a true UAC bypass looks very similar.  Metasploit's windows/local/bypassuac_injection exploit, for example, launches a child notepad.exe and then starts a remote thread in that new process to perform the UAC bypass.  The actual UAC bypass detection is very similar to the "safe" detections from above:
 
 [[images/uac-3.png]]
+
+
 
 More information about our Default File Association tactic detection mechanism (including the criteria for a process to be included or omitted) is included in the User's Guide present after logging in to the Veramine portal.
