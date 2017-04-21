@@ -8,9 +8,9 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[Accessibility Features|Accessibility-Features]] &#x2705; | [[Accessibility Features|Accessibility-Features]] &#x2705; | Binary Padding | Brute Force | 
 | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | Bypass User Account Control | Credential Dumping | 
 | [[Authentication Package|LSA-Packages]] &#x2705; | [[Bypass User Account Control|Bypass-User-Account-Control]] &#x2705; | Code Signing | Credential Manipulation | 
-| Basic Input/Output System ❌ | DLL Injection | Component Firmware | Credentials in Files | 
+| Basic Input/Output System ❌ | [[DLL Injection|DLL-Injection]] &#x2705; | Component Firmware | Credentials in Files | 
 | Bootkit ❌ | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | Component Object Model Hijacking | Exploitation of Vulnerability | 
-| [[Change Default File Association|Change-Default-File-Association]] &#x2705; | Exploitation of Vulnerability | DLL Injection | Input Capture | 
+| [[Change Default File Association|Change-Default-File-Association]] &#x2705; | Exploitation of Vulnerability | [[DLL Injection|DLL-Injection]] &#x2705; | Input Capture | 
 | Component Firmware ❌ | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | Network Sniffing | 
 | [[Component Object Model Hijacking|Component-Object-Model-Hijacking]] &#x2705; | Legitimate Credentials ❌ | [[DLL Side-Loading|DLL-Side-Loading]] &#x2705; | Two-Factor Authentication Interception | 
 | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Disabling Security Tools |   | 
