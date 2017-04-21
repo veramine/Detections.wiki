@@ -24,4 +24,4 @@ You can also see from the notepad.exe and sysprep.exe process tree that this pro
 
 [[images/uac-4.png]]
 
-More information about our Default File Association tactic detection mechanism (including the criteria for a process to be included or omitted) is included in the User's Guide present after logging in to the Veramine portal.
+We hope to enhance this detection in the future to reduce the types of false positives from legitimate UAC elevations and report only suspicious potential UAC bypasses.  In the meantime, we encourage review of the Token Change tactic detection description included in the User's Guide available after logging in to the Veramine portal.
