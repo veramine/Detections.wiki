@@ -6,6 +6,6 @@ Here is an example screenshot from the Binaries interface:
 
 [[images/codesigning-1.png]]
 
-
+In this example, the following companies are trusted:  Microsoft, 
 
 We hope to enhance this detection in the future to reduce the types of false positives from legitimate UAC elevations and report only suspicious potential UAC bypasses.  In the meantime, we encourage review of the Token Change tactic detection description included in the User's Guide available after logging in to the Veramine portal.
