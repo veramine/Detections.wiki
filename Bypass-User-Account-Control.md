@@ -12,7 +12,7 @@ Here's what happens what the Veramine sensor reports in response to a user click
 
 [[images/uac-2.png]]
 
-At first glance, a true UAC bypass looks very similar.  Metasploit's windows/local/bypassuac_injection exploit, for example, launches a child notepad.exe and then starts a remote thread in that new process to perform the UAC bypass.  The actual UAC bypass detection is very similar to the "safe" detections from above:
+At first glance, a true UAC bypass may look similar.  Metasploit's windows/local/bypassuac_injection exploit, for example, launches a child notepad.exe and then starts a remote thread in that new process to perform the UAC bypass via the sysprep DLL hijack method described at https://github.com/hfiref0x/UACME.  Here's an example of Veramine detecting that event:
 
 [[images/uac-3.png]]
 
