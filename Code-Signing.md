@@ -6,8 +6,8 @@ Here is an example screenshot from the Binaries interface:
 
 [[images/codesigning-1.png]]
 
-In this screenshot, you can see that the following companies are "Globally Trusted":  Microsoft, Google, VMWare, Mozilla.  Some of the Veramine detection algorithms would assign an event a lower severity if an attacker were able to sign malicious code using a code signing certificate issued by a trusted root to one of those companies. (If an attacker were able to sign malware as Microsoft, the world would have bigger problems than reduced Veramine detection capabilities.)
+In this screenshot, you can see that the following companies are "Globally Trusted":  Microsoft, Google, VMWare, Mozilla.  A subset of Veramine detection algorithms will assign a lesser severity when triaging events initiated by software signed by these trusted publishers, except in cases of process injection.  If an attacker were able to sign malicious code using a code signing certificate issued by a trusted root to one of those companies, we also would not apply some of our algorithms.  We believe this to be an unlikely case and thus treat these companies as "Globally Trusted"
 
+This screenshot also shows two companies marked as Trusted for only this Veramine customer and no others:  Dropbox and Pingman Tools.  Finally, two companies in this screenshot are marked as Untrusted: Cisco WebEx and Amazon Services.  Software from these companies are treated as more trusted than Unsigned software but not as trusted as either a company that has been explicitly marked as trusted (such as Dropbox) or any of the companies assigned to be trusted by Veramine.
 
-
-We hope to enhance this detection in the future to reduce the types of false positives from legitimate UAC elevations and report only suspicious potential UAC bypasses.  In the meantime, we encourage review of the Token Change tactic detection description included in the User's Guide available after logging in to the Veramine portal.
+You can read more in the Veramine User's Guide about the particular algorithms that change based on the presence of omission of trust via Code Signing certificates.  This User's Guide is available after logging in to the Veramine portal.
