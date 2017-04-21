@@ -12,5 +12,8 @@ Here's what happens what the Veramine sensor reports in response to a user click
 
 [[images/uac-2.png]]
 
+At first glance, a true UAC bypass looks very similar.  This is why UAC Bypass detections have "Low" Severity:
+
+[[images/uac-3.png]]
 
 More information about our Default File Association tactic detection mechanism (including the criteria for a process to be included or omitted) is included in the User's Guide present after logging in to the Veramine portal.
