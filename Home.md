@@ -13,7 +13,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[Change Default File Association|Change-Default-File-Association]] &#x2705; | [[Exploitation of Vulnerability|Exploitation-of-Vulnerability]] &#x2705; | [[DLL Injection|DLL-Injection]] &#x2705; | Input Capture | 
 | Component Firmware ❌ | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | Network Sniffing | 
 | [[Component Object Model Hijacking|Component-Object-Model-Hijacking]] &#x2705; | Legitimate Credentials ❌ | [[DLL Side-Loading|DLL-Side-Loading]] &#x2705; | Two-Factor Authentication Interception | 
-| [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Disabling Security Tools |   | 
+| [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | [[Disabling Security Tools|Disabling-Security-Tools]] &#x2705; |   | 
 | External Remote Services ❌ | [[New Service|New-Service]] &#x2705; | [[Exploitation of Vulnerability|Exploitation-of-Vulnerability]] &#x2705; |   | 
 | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | Path Interception ❌ | File Deletion |   | 
 | Hypervisor ❌ | Scheduled Task ❌ | File System Logical Offsets |   | 
