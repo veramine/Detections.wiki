@@ -18,7 +18,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | Path Interception ❌ | [[File Deletion|File-Deletion]] &#x2705; |   | 
 | Hypervisor ❌ | Scheduled Task ❌ | File System Logical Offsets ❌ |   | 
 | Legitimate Credentials ❌ | [[Service Registry Permissions Weakness|Service-Registry-Permissions-Weakness]]  &#x2705; | [[Indicator Blocking|Indicator-Blocking]] &#x2705; |   | 
-| [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Web Shell ❌ | Indicator Removal from Tools |   | 
+| [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Web Shell ❌ | [[Indicator Removal from Tools|Indicator-Removal-from-Tools]] |   | 
 | [[Logon Scripts|Logon-Scripts]] &#x2705; | | Indicator Removal on Host |   | 
 | [[Modify Existing Service|Modify-Existing-Service]] &#x2705; |  | Install Root Certificate |   | 
 | [[Netsh Helper DLL|Netsh-Helper-DLL]] &#x2705; |  | InstallUtil |   | 
