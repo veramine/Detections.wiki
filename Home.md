@@ -20,7 +20,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Legitimate Credentials ❌ | [[Service Registry Permissions Weakness|Service-Registry-Permissions-Weakness]]  &#x2705; | [[Indicator Blocking|Indicator-Blocking]] &#x2705; |   | 
 | [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Web Shell ❌ | [[Indicator Removal from Tools|Indicator-Removal-from-Tools]] &#x2705; |   | 
 | [[Logon Scripts|Logon-Scripts]] &#x2705; | | [[Indicator Removal on Host|Indicator-Removal-on-Host]] &#x2705; |   | 
-| [[Modify Existing Service|Modify-Existing-Service]] &#x2705; |  | Install Root Certificate |   | 
+| [[Modify Existing Service|Modify-Existing-Service]] &#x2705; |  | Install Root Certificate ❌ |   | 
 | [[Netsh Helper DLL|Netsh-Helper-DLL]] &#x2705; |  | InstallUtil |   | 
 | [[New Service|New-Service]] &#x2705; |  | Legitimate Credentials |   | 
 | Path Interception ❌ |  | MSBuild |   | 
