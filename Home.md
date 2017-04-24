@@ -33,7 +33,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Web Shell ❌ |  | Redundant Access ❌ |   | 
 | Windows Management Instrumentation Event Subscription ❌ |  | Regsvcs/Regasm |   | 
 | [[Winlogon Helper DLL|Winlogon-Helper-DLL]] &#x2705; | | Regsvr32 |   | 
-|  | | Rootkit |   | 
+|  | | Rootkit ❌ |   | 
 |  | | Rundll32 |   | 
 |  | | Scripting |   | 
 |  | | Software Packing |   | 
