@@ -26,7 +26,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Path Interception ❌ |  | MSBuild |   | 
 | Redundant Access ❌ |  | Masquerading |   | 
 | [[Registry Run Keys / Start Folder|Registry-Run-Key]] &#x2705; |  | Modify Registry |   | 
-| Scheduled Task ❌ |  | NTFS Extended Attributes |   | 
+| Scheduled Task ❌ |  | NTFS Extended Attributes ❌ |   | 
 | [[Security Support Provider|LSA-Packages]] &#x2705; |  | Network Share Connection Removal |   | 
 | [[Service Registry Permissions Weakness|Service-Registry-Permissions-Weakness]]  &#x2705; |  | Obfuscated Files or Information |   | 
 | Shortcut Modification ❌ |  | Process Hollowing |   | 
