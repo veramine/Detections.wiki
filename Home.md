@@ -37,4 +37,4 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 |  | | Rundll32 |   | 
 |  | | Scripting |   | 
 |  | | Software Packing |   | 
-|  | | Timestomp |   | 
+|  | | Timestomp ❌ |   | 
