@@ -6,6 +6,6 @@ The _legitimate_ use of InstallUtil.exe makes detecting its _malicious_ use more
 
 Of course, all the other Veramine detection engine rules continue to operate on InstallUtil.exe processes as well.  Further confidence can be gained in the suspiciousness of a particular InstallUtil.exe instance when multiple different Veramine detection rules flag it as suspicious.  In the case of this particular example, the simulated attacker ran InstallUtil.exe passing in an unsigned DLL in the current working directory, triggering the Veramine DLL sideloading detection algorithm:
 
-[[images/e32.png]]
+[[images/e32-1.png]]
 
 For more information about these types of Image Load detection algorithms, please review the Veramine User's Guide available after logging in to the Veramine portal.
