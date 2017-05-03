@@ -36,5 +36,5 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 |  | | Rootkit ❌ |   | 
 |  | | Rundll32 |   | 
 |  | | Scripting |   | 
-|  | | Software Packing |   | 
+|  | | Software Packing ❌ |   | 
 |  | | Timestomp ❌ |   | 
