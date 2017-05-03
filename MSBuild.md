@@ -1,1 +1,7 @@
 MSBuild.exe (Microsoft Build Engine) is a software build platform used by Visual Studio. It takes XML formatted project files that define requirements for building various platforms and configurations. Adversaries can use MSBuild to proxy execution of code through a trusted Windows utility. The inline task capability of MSBuild that was introduced in .NET version 4 allows for C# code to be inserted into the XML project file. MSBuild will compile and execute the inline task. MSBuild.exe is a signed Microsoft binary, so when it is used this way it can execute arbitrary code and bypass application whitelisting defenses that are configured to allow MSBuild.exe execution. You can read more about this attacker technique at https://attack.mitre.org/wiki/Technique/T1127.
+
+The Veramine detection engine reports this pattern of MSBuild.exe usage by detecting the behavior pattern.  Here is an example of a malicious MSBuild.exe:
+
+[[images/e31.png]]
+
+The Veramine detection engine is able to detect this pattern due to its low level visibility into process image loads.  For more information about Image Load detection algorithms, please review the Veramine User's Guide available after logging in to the Veramine portal.
