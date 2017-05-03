@@ -23,7 +23,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[Modify Existing Service|Modify-Existing-Service]] &#x2705; |  | Install Root Certificate ❌ |   | 
 | [[Netsh Helper DLL|Netsh-Helper-DLL]] &#x2705; |  | InstallUtil |   | 
 | [[New Service|New-Service]] &#x2705; |  | Legitimate Credentials ❌ |   | 
-| Path Interception ❌ |  | MSBuild |   | 
+| Path Interception ❌ |  | [[MSBuild|MSBuild]] &#x2705; |   | 
 | Redundant Access ❌ |  | Masquerading |   | 
 | [[Registry Run Keys / Start Folder|Registry-Run-Key]] &#x2705; |  | Modify Registry |   | 
 | Scheduled Task ❌ |  | NTFS Extended Attributes ❌ |   | 
