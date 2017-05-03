@@ -27,7 +27,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Redundant Access ❌ |  | Masquerading ❌ |   | 
 | [[Registry Run Keys / Start Folder|Registry-Run-Key]] &#x2705; |  | Modify Registry |   | 
 | Scheduled Task ❌ |  | NTFS Extended Attributes ❌ |   | 
-| [[Security Support Provider|LSA-Packages]] &#x2705; |  | Network Share Connection Removal |   | 
+| [[Security Support Provider|LSA-Packages]] &#x2705; |  | [[Network Share Connection Removal|Network-Share-Connection-Removal]] &#x2705; |   | 
 | [[Service Registry Permissions Weakness|Service-Registry-Permissions-Weakness]]  &#x2705; |  | [[Obfuscated Files or Information|Obfuscation-Files-or-Information]] &#x2705; |   | 
 | Shortcut Modification ❌ |  | Process Hollowing |   | 
 | Web Shell ❌ |  | Redundant Access ❌ |   | 
