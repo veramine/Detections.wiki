@@ -35,6 +35,6 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[Winlogon Helper DLL|Winlogon-Helper-DLL]] &#x2705; | | Regsvr32 |   | 
 |  | | Rootkit ❌ |   | 
 |  | | Rundll32 |   | 
-|  | | Scripting |   | 
+|  | | Scripting ❌ |   | 
 |  | | Software Packing ❌ |   | 
 |  | | Timestomp ❌ |   | 
