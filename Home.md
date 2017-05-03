@@ -21,7 +21,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Web Shell ❌ | [[Indicator Removal from Tools|Indicator-Removal-from-Tools]] &#x2705; |   | 
 | [[Logon Scripts|Logon-Scripts]] &#x2705; | | [[Indicator Removal on Host|Indicator-Removal-on-Host]] &#x2705; |   | 
 | [[Modify Existing Service|Modify-Existing-Service]] &#x2705; |  | Install Root Certificate ❌ |   | 
-| [[Netsh Helper DLL|Netsh-Helper-DLL]] &#x2705; |  | [[InstallUtil|InstallUtil] &#x2705; |   | 
+| [[Netsh Helper DLL|Netsh-Helper-DLL]] &#x2705; |  | [[InstallUtil|InstallUtil]] &#x2705; |   | 
 | [[New Service|New-Service]] &#x2705; |  | Legitimate Credentials ❌ |   | 
 | Path Interception ❌ |  | [[MSBuild|MSBuild]] &#x2705; |   | 
 | Redundant Access ❌ |  | Masquerading |   | 
