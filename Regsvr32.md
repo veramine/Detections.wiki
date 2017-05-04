@@ -8,6 +8,12 @@ With one click of the process detail link, we can see that this particular insta
 
 [[images/regsvr32-1.png]]
 
+We can click the button to reveal instances of the "Icon Overlay" detection bucket and we see what appears to be regsvr32 establishing a persistence mechanism:
+
 [[images/regsvr32-2.png]]
+
+We can click on the process details link of that process to get more details:
+
+[[images/regsvr32-3.png]]
 
 For more information about these types of Image Load detection algorithms, please review the Veramine User's Guide available after logging in to the Veramine portal.
