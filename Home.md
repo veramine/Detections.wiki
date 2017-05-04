@@ -32,7 +32,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Shortcut Modification ❌ |  | Process Hollowing |   
 | Web Shell ❌ |  | Redundant Access ❌ |   
 | Windows Management Instrumentation Event Subscription ❌ |  | [[Regsvcs/Regasm|Regsvcs-Regasm]] &#x2705; |   
-| [[Winlogon Helper DLL|Winlogon-Helper-DLL]] &#x2705; | | Regsvr32 |   
+| [[Winlogon Helper DLL|Winlogon-Helper-DLL]] &#x2705; | | [[Regsvr32|Regsvr32]] &#x2705; |   
 |  | | Rootkit ❌ |   
 |  | | Rundll32 |   
 |  | | Scripting ❌ |   
