@@ -16,4 +16,8 @@ We can click on the process details link of that process to get more details:
 
 [[images/regsvr32-3.png]]
 
+We see clues that this regsvr32.exe instances is related to likely-legitimate usage of the Dropbox client.  If we click the parent process, we can see the full process tree with regsvr32.exe used (legitimately) later in the sequence of processes:
+
+[[images/regsvr32-4.png]]
+
 For more information about these types of Image Load detection algorithms, please review the Veramine User's Guide available after logging in to the Veramine portal.
