@@ -20,4 +20,10 @@ We see clues that this regsvr32.exe instances is related to likely-legitimate us
 
 [[images/regsvr32-4.png]]
 
+The Veramine detection engine here highlighted several different possibly interesting instances of regsvr32.exe establishing a persistence mechanism. A few seconds of investigation revealed that this was just the signed, authorized DropboxUpdate.exe process running as a service and installing an icon overlay to enable the distinctive Dropbox icon user experience:
+
+[[image/regsvr32-5.png]]
+
+using regsvr32 legitimately to install its explorer icon overlay to enable
+
 For more information about these types of Image Load detection algorithms, please review the Veramine User's Guide available after logging in to the Veramine portal.
