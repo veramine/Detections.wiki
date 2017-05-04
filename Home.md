@@ -29,7 +29,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Scheduled Task ❌ |  | NTFS Extended Attributes ❌ |   
 | [[Security Support Provider|LSA-Packages]] &#x2705; |  | [[Network Share Connection Removal|Network-Share-Connection-Removal]] &#x2705; |   
 | [[Service Registry Permissions Weakness|Service-Registry-Permissions-Weakness]]  &#x2705; |  | [[Obfuscated Files or Information|Obfuscation-Files-or-Information]] &#x2705; |    
-| Shortcut Modification ❌ |  | Process Hollowing |   
+| Shortcut Modification ❌ |  | Process Hollowing [[images/comingsoon.png]] |   
 | Web Shell ❌ |  | Redundant Access ❌ |   
 | Windows Management Instrumentation Event Subscription ❌ |  | [[Regsvcs/Regasm|Regsvcs-Regasm]] &#x2705; |   
 | [[Winlogon Helper DLL|Winlogon-Helper-DLL]] &#x2705; | | [[Regsvr32|Regsvr32]] &#x2705; |   
