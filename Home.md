@@ -16,7 +16,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[DLL Search Order Hijacking|DLL-Side-Loading]] &#x2705; | [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | [[Disabling Security Tools|Disabling-Security-Tools]] &#x2705; |   
 | External Remote Services ❌ | [[New Service|New-Service]] &#x2705; | [[Exploitation of Vulnerability|Exploitation-of-Vulnerability]] &#x2705; |   
 | [[File System Permissions Weakness|File-System-Permissions-Weakness]] &#x2705; | Path Interception ❌ | [[File Deletion|File-Deletion]] &#x2705; |    
-| Hypervisor ❌ | Scheduled Task ❌ | File System Logical Offsets ❌ |   
+| Hypervisor ❌ | Scheduled Task ⏳ | File System Logical Offsets ❌ |   
 | Legitimate Credentials ❌ | [[Service Registry Permissions Weakness|Service-Registry-Permissions-Weakness]]  &#x2705; | [[Indicator Blocking|Indicator-Blocking]] &#x2705; |   
 | [[Local Port Monitor|Local-Port-Monitor]] &#x2705; | Web Shell ❌ | [[Indicator Removal from Tools|Indicator-Removal-from-Tools]] &#x2705; |   
 | [[Logon Scripts|Logon-Scripts]] &#x2705; | | [[Indicator Removal on Host|Indicator-Removal-on-Host]] &#x2705; |   
@@ -26,7 +26,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | Path Interception ❌ |  | [[MSBuild|MSBuild]] &#x2705; |   
 | Redundant Access ❌ |  | Masquerading ❌ |   
 | [[Registry Run Keys / Start Folder|Registry-Run-Key]] &#x2705; |  | Modify Registry ❌ |    
-| Scheduled Task ❌ |  | NTFS Extended Attributes ❌ |   
+| Scheduled Task ⏳ |  | NTFS Extended Attributes ❌ |   
 | [[Security Support Provider|LSA-Packages]] &#x2705; |  | [[Network Share Connection Removal|Network-Share-Connection-Removal]] &#x2705; |   
 | [[Service Registry Permissions Weakness|Service-Registry-Permissions-Weakness]]  &#x2705; |  | [[Obfuscated Files or Information|Obfuscation-Files-or-Information]] &#x2705; |    
 | Shortcut Modification ❌ |  | Process Hollowing ⏳ |   
