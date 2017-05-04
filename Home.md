@@ -31,7 +31,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 | [[Service Registry Permissions Weakness|Service-Registry-Permissions-Weakness]]  &#x2705; |  | [[Obfuscated Files or Information|Obfuscation-Files-or-Information]] &#x2705; |    
 | Shortcut Modification ❌ |  | Process Hollowing |   
 | Web Shell ❌ |  | Redundant Access ❌ |   
-| Windows Management Instrumentation Event Subscription ❌ |  | Regsvcs/Regasm |   
+| Windows Management Instrumentation Event Subscription ❌ |  | [[Regsvcs/Regasm|Regsvcs-Regasm]] &#x2705; |   
 | [[Winlogon Helper DLL|Winlogon-Helper-DLL]] &#x2705; | | Regsvr32 |   
 |  | | Rootkit ❌ |   
 |  | | Rundll32 |   
