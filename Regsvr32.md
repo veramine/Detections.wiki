@@ -6,9 +6,8 @@ The Veramine detection engine reports instances where Regsvr32.exe exhibits susp
 
 With one click of the process detail link, we can see that this particular instance of regsvr32.exe also launched a child process, unusual behavior diverging from its norm.  However, the legitimate use of regsvr32.exe by a wide variety of different types of software can make detecting malicious use of regsvr32.exe more difficult.  For example, in this simple demo environment, a search in the detections interface for "regsvr" shows several different detections that look suspicious, in addition to the x86.dll indicator highlighted above:
 
-[[images/regsvr32.png]]
-
 [[images/regsvr32-1.png]]
 
+[[images/regsvr32-2.png]]
 
 For more information about these types of Image Load detection algorithms, please review the Veramine User's Guide available after logging in to the Veramine portal.
