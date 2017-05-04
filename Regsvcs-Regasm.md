@@ -1,6 +1,6 @@
 Regsvcs and Regasm are Windows command-line utilities that are used to register .NET Component Object Model (COM) assemblies. Both are digitally signed by Microsoft.  Adversaries can use Regsvcs and Regasm to proxy execution of code through a trusted Windows utility. Both utilities may be used to bypass process whitelisting through use of attributes within the binary to specify code that should be run before registration or unregistration: [ComRegisterFunction] or [ComUnregisterFunction] respectively. The code with the registration and unregistration attributes will be executed even if the process is run under insufficient privileges and fails to execute.  You can learn more about this attacker technique at https://attack.mitre.org/wiki/Technique/T1121.
 
-Veramine's detection engine highlights any unknown, new, or suspicious Regsvcs or Regasm image loads. Here we see examples where these processes load an unsigned DLL that have not previously been loaded by that particular process:
+Veramine's detection engine highlights any unknown, new, or suspicious Regsvcs or Regasm image loads. Here we see an example of Regsvcs loading an unsigned DLL that had never previously been loaded by Regsvcs:
 
 [[images/e33.png]]
 
