@@ -15,5 +15,3 @@ The same page also shows all the binaries loaded by this process.  In this case,
 Clicking on any of these binaries reveals this was likely to be a legitimate software install and not an attacker persistence mechanism.  For extra verification, one could click the Download link to get a copy of this binary as the Veramine platform saves a single copy of every binary loaded by any process across the corporate network.
 
 [[images/e16-4.png]]
-
-For more information about our AppInit DLL tactic detection mechanism, please login to the Veramine portal and review the User's Guide Registry Writes detection category.
