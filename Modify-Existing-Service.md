@@ -5,5 +5,3 @@ Adversaries can modify an existing service to persist malware on a system by usi
 Veramine's detection engine detects service configuration changes via its deep integration with the Windows Service Control Manager.  Here is an example of the service configuration changing:
 
 [[images/e30-1.png]]
-
-More information about our Service Configuration Manager (SCM) detection mechanisms are included in the User's Guide available after logging into the Veramine portal.
