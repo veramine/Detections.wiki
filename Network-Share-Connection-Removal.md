@@ -3,5 +3,3 @@ Windows shared drive and Windows Admin Shares connections can be removed when no
 The Veramine product detects this type of behavior by flagging commands run that are often used by attackers and rarely executed by normal users.  This type of detection mechanism sweeps up a wide variety of both authorized and unauthorized behavior.  This algorithm is not specifically focused on detecting the removal of network shares but instead it captures many different legitimate commands that may be attractive to attackers.  Therefore, this "bucket" of detection results is best used to gain additional insight into behavior flagged separately by other detection methods.  Here's an example of the types of commands that are flagged by this algorithm:
 
 [[images/r2.png]]
-
-You can read more about detection algorithms executed in response to process creation in the Veramine User's Guide after logging in to the Veramine portal.
