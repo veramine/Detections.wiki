@@ -7,5 +7,3 @@ Veramine's detection engine highlights any unknown, new, or suspicious Regsvcs o
 These kind of generic detections can be treated with additional weight when multiple different heuristics indicate suspiciousness.  In this case above, we see that the unsigned x86.dll binary had not previously been loaded by Regsvcs but also that it was loaded from the current working directory of the process.  Further investigation into the process is just one click away.  The process details page shows the full process chain.  In this case, regsvcs.exe spawned an additional child process.  The new process was a seemingly harmless calc.exe in this case but real-world post-exploitation attacker activity may involve more suspicious-looking processes.
 
 [[images/e33-2.png]]
-
-For more information about this kind of Image Load detection involving sensitive "Container Processes", please login to the Veramine portal and review the User's Guide Registry Writes and Image Loads detection categories.
