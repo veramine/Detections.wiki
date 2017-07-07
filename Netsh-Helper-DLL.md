@@ -20,4 +20,4 @@ As you can see, this netsh.exe was launched as part of the Dropbox installation 
 
 Each detection of this type (netsh.exe child process) will be bucketized by child process name.  So you'll need to make one determination on trustworthiness per unique child process.  In your environment, if conhost.exe appears to be a safe child process of netsh.exe, you might consider Hiding that single detection bucket to cause new instances of it to not appear in your detections feed by default.
 
-You may find this Netsh Helper DLL useful to trigger the Veramine detection algorithms related to Netsh Helper DLLs:  https://github.com/outflanknl/NetshHelperBeacon.  You can also read more information about tactics related to the Netsh Helper DLL in the User's Guide hosted on the Veramine portal after logging in as a valid customer.
+You may find this Netsh Helper DLL useful to trigger the Veramine detection algorithms related to Netsh Helper DLLs:  https://github.com/outflanknl/NetshHelperBeacon.  
