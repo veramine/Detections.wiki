@@ -5,5 +5,3 @@ Veramine's detection engine highlights instances where the registry key specifyi
 [[images/e18-1.png]]
 
 Note that the Veramine detection engine is less likely to detect instances where an existing login script is modified by an attacker.
-
-For more information about our Login Script tactic detection mechanism, please login to the Veramine portal and review the User's Guide Registry Writes detection category.
