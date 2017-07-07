@@ -3,5 +3,3 @@ Windows contains accessibility features that may be launched with a key combinat
 Veramine's detection engine detects instances where an application has changed the accessibility features in a manner that looks like the "Sticky Keys" style attack.  Here is an example detection:
 
 [[images/e10-1.png]]
-
-For more information about our Accessibility Features tactic detection, please login to the Veramine portal and review the User's Guide Registry Writes detection category.
