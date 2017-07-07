@@ -12,4 +12,4 @@ Here's an example of an attacker launching a trusted, signed process from a dire
 
 [[images/e7-1.png]]
 
-The Veramine detection engine is able to detect these and several additional types of DLL injection situations by processing the wealth of low level information sent by the Veramine sensor.  For more information about these types of process injection algorithms, please review the Veramine User's Guide available after logging in to the Veramine portal.
+The Veramine detection engine is able to detect these and several additional types of DLL injection situations by processing the wealth of low level information sent by the Veramine sensor. 
