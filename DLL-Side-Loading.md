@@ -3,5 +3,3 @@ Windows programs may specify DLLs that are loaded at runtime. Programs that impr
 Veramine detects these types of condition by evaluating every image load made by every process.  We have a number of heuristics we use to highlight the image loads that match the criteria of a DLL side-loading attack.  Here is an example detection of this type of attack:
 
 [[images/e7-1.png]]
-
-For full details about our DLL Side-Loading and Search Order hijacking tactics detection, please login to the Veramine portal and review the User's Guide Image Loads detection category.
