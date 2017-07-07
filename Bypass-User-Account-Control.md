@@ -22,4 +22,4 @@ You can also see from the notepad.exe and sysprep.exe process tree that this pro
 
 [[images/uac-4.png]]
 
-We hope to enhance this detection in the future to reduce the types of false positives from legitimate UAC elevations and report only suspicious potential UAC bypasses.  In the meantime, we encourage review of the Token Change tactic detection description included in the User's Guide available after logging in to the Veramine portal.
+We hope to enhance this detection in the future to reduce the types of false positives from legitimate UAC elevations and report only suspicious potential UAC bypasses. 
