@@ -11,5 +11,3 @@ New service detection is a "Low" severity detection because services are created
 [[images/e12a-1.png]]
 
 [[images/e12b-2.png]]
-
-For more information about Windows Service related tactic detections, please login to the Veramine portal and review the User's Guide Windows Services detection category.
