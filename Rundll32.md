@@ -8,4 +8,4 @@ These kind of generic detections can be treated with additional weight when mult
 
 [[images/e36-2.png]]
 
-We can see here that the rundll32.exe create a child process, an innocuous calc.exe in this case.  Real-world post-exploitation attacker activity may involve more suspicious-looking processes.  You can find more information about this kind of Image Load detection involving sensitive "Container Processes", please login to the Veramine portal and review the User's Guide Registry Writes and Image Loads detection categories.
+We can see here that the rundll32.exe create a child process, an innocuous calc.exe in this case.  Real-world post-exploitation attacker activity may involve more suspicious-looking processes. 
