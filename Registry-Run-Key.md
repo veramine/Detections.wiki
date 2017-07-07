@@ -6,7 +6,4 @@ Veramine's detection engine flags every new run key created and every modificati
 
 [[images/e22-1.png]]
 
-For more information about Windows Registry related tactic detections, please login to the Veramine portal and review the User's Guide Windows registry detection category.
-
-
 
