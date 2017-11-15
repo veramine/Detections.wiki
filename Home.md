@@ -5,7 +5,7 @@ At Veramine we found this matrix to be a helpful way for defenders to think abou
 
 | Persistence |  Privilege Escalation | Defense Evasion |  
 |-------------|-----------------------|-----------------|
-| [[Accessibility Features|Accessibility-Features]] &#x2705; | [[Accessibility Features|Accessibility-Features]] &#x2705; | [[Binary Padding|Binary-Padding]] &#x2705; | 
+| [[Accessibility Features|Accessibility-Features]]  &#x2705; | [[Accessibility Features|Accessibility-Features]] &#x2705; | [[Binary Padding|Binary-Padding]] &#x2705; | 
 | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | [[AppInit DLLs|AppInit-DLLs]] &#x2705; | [[Bypass User Account Control|Bypass-User-Account-Control]] &#x2705; | 
 | [[Authentication Package|LSA-Packages]] &#x2705; | [[Bypass User Account Control|Bypass-User-Account-Control]] &#x2705; | [[Code Signing|Code-Signing]] &#x2705; | 
 | Basic Input/Output System ❌ | [[DLL Injection|DLL-Injection]] &#x2705; | Component Firmware ❌ | 
